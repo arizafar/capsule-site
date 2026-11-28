@@ -28,7 +28,7 @@
       <tr><td>SMS (Galaxy Store version only)</td><td>Finds one-time codes, card statements and spends in your inbox. Not requested by the Google Play version.</td><td>Stays on the phone</td></tr>
       <tr><td>Calendar</td><td>Shows meetings 15 minutes before they start.</td><td>Stays on the phone</td></tr>
       <tr><td>Microphone</td><td>Voice notes, only while you hold the mic. Speech is turned into text by your phone's speech recognition service.</td><td>Text stays on the phone</td></tr>
-      <tr><td>Approximate location</td><td>Weather for your area.</td><td>Rounded coordinates are sent to Open-Meteo</td></tr>
+      <tr><td>Approximate location</td><td>Weather for your area.</td><td>Coordinates rounded to about 100 m are sent to Open-Meteo; your phone's place-name lookup gives the area name</td></tr>
       <tr><td>Display over other apps</td><td>Shows the ring and notifications at the camera when Accessibility is off.</td><td>Not applicable</td></tr>
       <tr><td>Usage access (optional)</td><td>Lets Capsule see when you leave a banking app, so it can come back.</td><td>Stays on the phone</td></tr>
     </tbody>
@@ -38,6 +38,7 @@
   <h2>Outside services</h2>
   <ul>
     <li><b>Open-Meteo</b> (open-meteo.com) for weather and air quality. Capsule sends approximate coordinates of your area. See Open-Meteo's own terms.</li>
+    <li><b>Your phone's place-name lookup</b> (Android's built-in geocoder, provided by your phone's location services) turns the approximate location into the area name shown above the weather.</li>
     <li><b>Google News</b> RSS for headlines. Capsule requests the public news feed; it sends nothing about you.</li>
     <li><b>Shizuku</b> (optional, separate app) only if you choose to set up automatic pause for banking apps.</li>
   </ul>
